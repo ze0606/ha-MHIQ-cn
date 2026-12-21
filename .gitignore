@@ -1,0 +1,18 @@
+# __pycache__/
+*.pyc
+*.pyo
+*.py[cod]
+*.bak
+*.orig
+*~
+*.swp
+*.swo
+.DS_Store
+.idea/
+.vscode/
+.env
+temp/
+*.md.bak
+# Internal development notes - NOT for public repo
+REVERSE_ENGINEERING_RECORD.md
+SLAC_PROJECT_STATUS.md
